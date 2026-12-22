@@ -1,0 +1,27 @@
+GUNNSHOT — Research Purposes Only
+
+To the extent that the project contributors hold the relevant rights,
+they grant permission to copy, build, run, study and modify the original
+software and documentation solely for research purposes. This includes
+testing timing, sample selection and playback behavior. This permission
+does not extend to redistribution or use in released music.
+
+The project claims no ownership of any sampled audio, vocal performance,
+underlying musical work or original sound recording. All rights in those
+materials remain with their respective rights holders. This applies to
+the samples in the PCM bank and to copies embedded in compiled plugins.
+No license to those materials is granted or implied. Their inclusion
+does not imply authorization, affiliation or endorsement.
+
+This notice does not limit rights available under applicable law.
+
+Warranty and liability
+
+The software is provided as is, without warranty of any kind. Automatic
+playback is probabilistic. Vocal samples may trigger unexpectedly, vary
+in level or play at unintended times. Check monitoring levels and test
+the software before any live use.
+
+To the extent permitted by applicable law, the contributors accept no
+liability for loss or damage arising from use of the software, including
+unexpected vocal playback, audio peaks or interruptions to a performance.
