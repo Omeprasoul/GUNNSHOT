@@ -1,0 +1,1633 @@
+[
+  {
+    "id": 1,
+    "offset": 0,
+    "frames": 34983,
+    "duration": 0.7932653061224489,
+    "group": 1,
+    "sha256": "c24971e1cfe4bcdeac2e4d8e9b7c5c781ae54f4527878cdb1a8d7b7bb609e346",
+    "label": "BRRRRR",
+    "source": "gunnshot - BRRRRR.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 2,
+    "offset": 34983,
+    "frames": 101345,
+    "duration": 2.2980725623582767,
+    "group": 3,
+    "sha256": "9cbfc619e8d52af575b214ae2070adc9cadc3e323cffaa6706c6b18a7a0d9733",
+    "label": "BOOM BOOM HARD",
+    "source": "gunnshot - Track 2 BOOM BOOM HARD.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 3,
+    "offset": 136328,
+    "frames": 136540,
+    "duration": 3.0961451247165535,
+    "group": 4,
+    "sha256": "9166255097715338913bc31a7d27ab81535e8ae7b9b769f6147a236079544b7f",
+    "label": "boom boom boom boom boom AYO",
+    "source": "gunnshot - Track 3 boom boom boom boom boom AYO.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 4,
+    "offset": 272868,
+    "frames": 64878,
+    "duration": 1.471156462585034,
+    "group": 2,
+    "sha256": "baa07f6e2bc65325f57df9b0db31b16f6d2d1a3324497863376392653160f11c",
+    "label": "tututututu",
+    "source": "gunnshot - Track 4 tututututu.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 5,
+    "offset": 337746,
+    "frames": 130604,
+    "duration": 2.9615419501133786,
+    "group": 4,
+    "sha256": "c543306ec036cf2f92966a99a9c4b05c7fd3b1147a7517edfff7acd26ec3b19d",
+    "label": "tutututututu",
+    "source": "gunnshot - Track 5 tutututututu.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 6,
+    "offset": 468350,
+    "frames": 35407,
+    "duration": 0.8028798185941043,
+    "group": 1,
+    "sha256": "8dce00f8993926eae3f59a86efe4836af4265d88207c73a3653ed6272153d8ba",
+    "label": "SKRRRR",
+    "source": "gunnshot - Track 6 SKRRRR.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 7,
+    "offset": 503757,
+    "frames": 15053,
+    "duration": 0.3413378684807256,
+    "group": 0,
+    "sha256": "a632beca5c48b755eb739c06ee68c2a1394cd2e7ea8655a606c802409660d88a",
+    "label": "brrrr",
+    "source": "gunnshot - Track 7 brrrr.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 8,
+    "offset": 518810,
+    "frames": 19506,
+    "duration": 0.44231292517006804,
+    "group": 0,
+    "sha256": "6bbce92a48439641110c2f32be7adad3f11a2e340bd1156518346f7ac593d974",
+    "label": "ah",
+    "source": "gunnshot - Track 8 ah.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 9,
+    "offset": 538316,
+    "frames": 20354,
+    "duration": 0.4615419501133787,
+    "group": 0,
+    "sha256": "c67ba0138b7b5022dae9b052f6b28cc9a4a1301f789cd716bf927534cd3d6bd6",
+    "label": "uh huh",
+    "source": "gunnshot - Track 9 uh huh.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 10,
+    "offset": 558670,
+    "frames": 15689,
+    "duration": 0.35575963718820863,
+    "group": 0,
+    "sha256": "d765066c377ccbea43b17bdcfcbf4650c7f82be4a833da59219632ef6712e370",
+    "label": "grrr",
+    "source": "gunnshot - Track 10 grrr.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 11,
+    "offset": 574359,
+    "frames": 25018,
+    "duration": 0.5673015873015873,
+    "group": 0,
+    "sha256": "711b01e977b027f3c5a078a382c81cee8e611136e294db82236f1eaef906a56f",
+    "label": "uh huh",
+    "source": "gunnshot - Track 11 uh huh.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 12,
+    "offset": 599377,
+    "frames": 33075,
+    "duration": 0.75,
+    "group": 1,
+    "sha256": "9d7b2c19a47779b97a2e0bf6e334434beb680ca80a899b42410c06955708da2e",
+    "label": "uh huh",
+    "source": "gunnshot - Track 12 uh huh.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 13,
+    "offset": 632452,
+    "frames": 12933,
+    "duration": 0.293265306122449,
+    "group": 0,
+    "sha256": "b63c49402e6862a3fc06a6cf3e287e131bcc8af446dd0ec5d18a5355c06daa4f",
+    "label": "AH",
+    "source": "gunnshot - Track 13 AH.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 14,
+    "offset": 645385,
+    "frames": 37951,
+    "duration": 0.8605668934240362,
+    "group": 1,
+    "sha256": "bfc4428e60eacc1dc435f5d5e29d867debc995237c6b85b75fa46b379b00cde6",
+    "label": "VROOM VRROOM",
+    "source": "gunnshot - Track 14 VROOM VRROOM.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 15,
+    "offset": 683336,
+    "frames": 15477,
+    "duration": 0.35095238095238096,
+    "group": 0,
+    "sha256": "d7002e3700607122c4282bd6895e8013f23de6f7237d3f0505247716274e39f1",
+    "label": "ah",
+    "source": "gunnshot - Track 15 ah.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 16,
+    "offset": 698813,
+    "frames": 34559,
+    "duration": 0.7836507936507936,
+    "group": 1,
+    "sha256": "40b22e78494da3de1a90daec78c15f054fb43492a132cc45a4a044109b8f4feb",
+    "label": "skrrrrrrrrr",
+    "source": "gunnshot - Track 16skrrrrrrrrr.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 17,
+    "offset": 733372,
+    "frames": 27138,
+    "duration": 0.6153741496598639,
+    "group": 0,
+    "sha256": "f91f0d4889a207a53e3561842a86c191889a2d07ff10eabbdd379f882dc34541",
+    "label": "ah",
+    "source": "gunnshot - Track 17ah.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 18,
+    "offset": 760510,
+    "frames": 61698,
+    "duration": 1.399047619047619,
+    "group": 2,
+    "sha256": "0a47b521e15993696f8604d2b3ae41cfbcf5a93f7057c54e19b669aede5d5cfb",
+    "label": "snifff",
+    "source": "gunnshot - Track 18 snifff.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 19,
+    "offset": 822208,
+    "frames": 33075,
+    "duration": 0.75,
+    "group": 1,
+    "sha256": "ab811acdae6ba3a880c09fb83a0fbcf394788894cade12f9dbe4fccca51b4f9c",
+    "label": "UH-HUH",
+    "source": "gunnshot - Track 19 UH-HUH.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 20,
+    "offset": 855283,
+    "frames": 37739,
+    "duration": 0.8557596371882086,
+    "group": 1,
+    "sha256": "d52ffbbcf47e26286af8af07d9b314e794a26e3806f28ac814be34bcc74875b7",
+    "label": "tutututututut",
+    "source": "gunnshot - Track 20tutututututut.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 21,
+    "offset": 893022,
+    "frames": 36679,
+    "duration": 0.8317233560090703,
+    "group": 1,
+    "sha256": "f3d05656ba0417d46c7f5fe2735a8357a2526b30bfca13a0859c41390470b3f1",
+    "label": "tutututututut",
+    "source": "gunnshot - Track 21tutututututut.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 22,
+    "offset": 929701,
+    "frames": 92864,
+    "duration": 2.105759637188209,
+    "group": 3,
+    "sha256": "a65e68300b28fb87e1b08c201cd55ed9f6370a8b2dac9c5137cd510f1c10ac5e",
+    "label": "tutututututut",
+    "source": "gunnshot - Track 22 tutututututut.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 23,
+    "offset": 1022565,
+    "frames": 62970,
+    "duration": 1.4278911564625851,
+    "group": 2,
+    "sha256": "92f6d988ba9eea17d6b0698c906293750d5137d3122a1ef343e54ef1ae8151c5",
+    "label": "boom boom boom boom",
+    "source": "gunnshot - Track 23boom boom boom boom.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 24,
+    "offset": 1085535,
+    "frames": 71450,
+    "duration": 1.6201814058956916,
+    "group": 2,
+    "sha256": "0c012e6e9290faea8a1ce1ce2f6ebfda9fd15f01414ea1daf135c3ecffd1ed96",
+    "label": "boom boom boom boom",
+    "source": "gunnshot - Track 24boom boom boom boom.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 25,
+    "offset": 1156985,
+    "frames": 93076,
+    "duration": 2.1105668934240365,
+    "group": 3,
+    "sha256": "f9e78051bd56c034154a6bee5079d99813bc4e38f941dc2243755a991c33c12b",
+    "label": "boom boom boom ayo",
+    "source": "gunnshot - Track 25 boom boom boom ayo.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 26,
+    "offset": 1250061,
+    "frames": 145445,
+    "duration": 3.2980725623582767,
+    "group": 4,
+    "sha256": "037219534ae9a9a2465ebfecce0c14c993acae5bc340170e2215d94ccbb2d5fc",
+    "label": "boom boom boom boom boom ayo",
+    "source": "gunnshot - Track 26 boom boom boom boom boom ayo.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 27,
+    "offset": 1395506,
+    "frames": 65090,
+    "duration": 1.4759637188208616,
+    "group": 2,
+    "sha256": "68dd4ba51fd90892a68eb251e5a0dcfe6154190357e76e8b7c4feafc468f8f56",
+    "label": "brrrrrrrrrr",
+    "source": "gunnshot - Track 27 brrrrrrrrrr.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 28,
+    "offset": 1460596,
+    "frames": 54489,
+    "duration": 1.235578231292517,
+    "group": 1,
+    "sha256": "89a87fc482799e6af685ed8ea1eb28c4a77d2db0d282498e0ff76a039c91e318",
+    "label": "ayo",
+    "source": "gunnshot - Track 28 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 5733,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        10
+      ],
+      [
+        "aprefix",
+        11,
+        22
+      ],
+      [
+        "yotail",
+        23,
+        60
+      ],
+      [
+        "<sil>",
+        61,
+        162
+      ]
+    ]
+  },
+  {
+    "id": 29,
+    "offset": 1515085,
+    "frames": 118519,
+    "duration": 2.6875056689342403,
+    "group": 4,
+    "sha256": "c797b0f55833317d56bb26101ae6aeaea3ba54338e3973363719f43eafc16c15",
+    "label": "brrrrrrrrrrr AYO",
+    "source": "gunnshot - Track 29 brrrrrrrrrrr AYO.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 30,
+    "offset": 1633604,
+    "frames": 73571,
+    "duration": 1.6682766439909298,
+    "group": 2,
+    "sha256": "ec669227980809010d6dbd228b9bfdba4b5dd3b5c095e81fd27be9d68cb784b0",
+    "label": "skrrrrrrrrrr",
+    "source": "gunnshot - Track 30 skrrrrrrrrrr.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 31,
+    "offset": 1707175,
+    "frames": 23746,
+    "duration": 0.5384580498866213,
+    "group": 0,
+    "sha256": "62b1ecd42fc6e8227b830ebbd9eb6e2aa4255e17518e1fc7ff42bec6e05707da",
+    "label": "ah",
+    "source": "gunnshot - Track 31 ah.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 32,
+    "offset": 1730921,
+    "frames": 72511,
+    "duration": 1.6442403628117914,
+    "group": 2,
+    "sha256": "2265e47d4d7063e7f4c91ff8464142c2b0e857ca1063ba66a955b0b558b609e0",
+    "label": "ayo ayo ayo ayo",
+    "source": "gunnshot - Track 32 ayo ayo ayo ayo.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 33,
+    "offset": 1803432,
+    "frames": 41556,
+    "duration": 0.942312925170068,
+    "group": 1,
+    "sha256": "016773a69dfe47e37c7ef64114a4cb01c36550eb39880a13ece9f3ec1da3608b",
+    "label": "ayo ayo",
+    "source": "gunnshot - Track 33 ayo ayo.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 34,
+    "offset": 1844988,
+    "frames": 78235,
+    "duration": 1.7740362811791384,
+    "group": 3,
+    "sha256": "fefe0e74bd458840c742f1779c42657bb7965b29db31f938dee75f12b1f4efa8",
+    "label": "brrrr",
+    "source": "gunnshot - Track 34 brrrr.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 35,
+    "offset": 1923223,
+    "frames": 36467,
+    "duration": 0.8269160997732427,
+    "group": 1,
+    "sha256": "705fbdb739fcb7564c36879ef55aeb2ab82ea81b54fd28d17006f97ef659eb5c",
+    "label": "ayo",
+    "source": "gunnshot - Track 35 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 5733,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        10
+      ],
+      [
+        "aprefix",
+        11,
+        22
+      ],
+      [
+        "yotail",
+        23,
+        59
+      ],
+      [
+        "<sil>",
+        60,
+        121
+      ]
+    ]
+  },
+  {
+    "id": 36,
+    "offset": 1959690,
+    "frames": 16962,
+    "duration": 0.3846258503401361,
+    "group": 0,
+    "sha256": "fc74c31b8e0384be7bbe1f90d3b167faa665f6adaae345c8ef20a842a86a7edd",
+    "label": "brrrrr",
+    "source": "gunnshot - Track 36 brrrrr.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 37,
+    "offset": 1976652,
+    "frames": 27138,
+    "duration": 0.6153741496598639,
+    "group": 0,
+    "sha256": "1d408fc2573cf76450890050e14bd29618bd9747c42b605d6b97af51ec027c2a",
+    "label": "brrrrrrrrrr",
+    "source": "gunnshot - Track 37 brrrrrrrrrr.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 38,
+    "offset": 2003790,
+    "frames": 16113,
+    "duration": 0.3653741496598639,
+    "group": 0,
+    "sha256": "daf236ad76d3d1b2a32a2506a923698915d3ced8a96b4d044127f94691dc1047",
+    "label": "ah",
+    "source": "gunnshot - Track 38 ah.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 39,
+    "offset": 2019903,
+    "frames": 42404,
+    "duration": 0.9615419501133787,
+    "group": 1,
+    "sha256": "8b3a38953aabc3e4d1ab6881381f646ebec7f33441312dac9c43386e7b49e98d",
+    "label": "ayo",
+    "source": "gunnshot - Track 39 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 10143,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        10
+      ],
+      [
+        "aprefix",
+        11,
+        32
+      ],
+      [
+        "yotail",
+        33,
+        69
+      ],
+      [
+        "<sil>",
+        70,
+        134
+      ]
+    ]
+  },
+  {
+    "id": 40,
+    "offset": 2062307,
+    "frames": 31803,
+    "duration": 0.721156462585034,
+    "group": 0,
+    "sha256": "7235c08454b01a564cba391bf9a2897208334d398b27d1a3f3e8feec3071f467",
+    "label": "AH",
+    "source": "gunnshot - Track 40 AH.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 41,
+    "offset": 2094110,
+    "frames": 41132,
+    "duration": 0.9326984126984127,
+    "group": 1,
+    "sha256": "16c3ef987c123be4df2a155b48fc521935c8bc90847d3e362e4f4230a616609c",
+    "label": "boom boom boom",
+    "source": "gunnshot - Track 41boom boom boom.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 42,
+    "offset": 2135242,
+    "frames": 50461,
+    "duration": 1.1442403628117914,
+    "group": 1,
+    "sha256": "ade5d9bdba19d241e91fa85bf0547b5c482b647f9ad8010551036f0241590ae4",
+    "label": "boom boom boom boom",
+    "source": "gunnshot - Track 42boom boom boom boom.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 43,
+    "offset": 2185703,
+    "frames": 59577,
+    "duration": 1.350952380952381,
+    "group": 2,
+    "sha256": "35144169656bcfc306678c0a0e001d8a39478d132c31023c8c41113ed60a453a",
+    "label": "boom boom bom",
+    "source": "gunnshot - Track 43 boom boom bom.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 44,
+    "offset": 2245280,
+    "frames": 67846,
+    "duration": 1.5384580498866214,
+    "group": 2,
+    "sha256": "b438c76b09240c0f164c4b3fb159a3a0439fc9e405b1bd656453083fd57281eb",
+    "label": "boom boom boom",
+    "source": "gunnshot - Track 44 boom boom boom.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 45,
+    "offset": 2313126,
+    "frames": 76751,
+    "duration": 1.7403854875283447,
+    "group": 2,
+    "sha256": "2b191187d0b25c58fbe5a4a9e09820f034ceca94233a6fd1cd02a8873655df89",
+    "label": "boomboomboom",
+    "source": "gunnshot - Track 45 boomboomboom.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 46,
+    "offset": 2389877,
+    "frames": 62334,
+    "duration": 1.4134693877551021,
+    "group": 2,
+    "sha256": "a17ade1114a38268b95096bfdbdad23ba3d2dcfcaeb7d2df306cc9a2dbf1297d",
+    "label": "boom boom boom boom ayo",
+    "source": "gunnshot - Track 46 boom boom boom boom ayo.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 47,
+    "offset": 2452211,
+    "frames": 29047,
+    "duration": 0.6586621315192743,
+    "group": 0,
+    "sha256": "f2cc298b2535cb18aceac17107ddb8846a4707fa172233fc09895493a1af4428",
+    "label": "ayo + boom",
+    "source": "gunnshot - Track 47 ayo + boom.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 48,
+    "offset": 2481258,
+    "frames": 30319,
+    "duration": 0.6875056689342404,
+    "group": 0,
+    "sha256": "452043c99372c5d601857020ac7cf73d9520bc963fcf03e27e1605b54b81d8d7",
+    "label": "ayo",
+    "source": "gunnshot - Track 48 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 10143,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        10
+      ],
+      [
+        "aprefix",
+        11,
+        32
+      ],
+      [
+        "yotail",
+        33,
+        68
+      ],
+      [
+        "<sil>",
+        69,
+        107
+      ]
+    ]
+  },
+  {
+    "id": 49,
+    "offset": 2511577,
+    "frames": 31591,
+    "duration": 0.7163492063492064,
+    "group": 0,
+    "sha256": "b889088d193b2de9efb8d701cc7e8d17e3d15c9bf45300a7bbc322854a5c8489",
+    "label": "ayo",
+    "source": "gunnshot - Track 49 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 5733,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        10
+      ],
+      [
+        "aprefix",
+        11,
+        22
+      ],
+      [
+        "yotail",
+        23,
+        57
+      ],
+      [
+        "<sil>",
+        58,
+        110
+      ]
+    ]
+  },
+  {
+    "id": 50,
+    "offset": 2543168,
+    "frames": 26078,
+    "duration": 0.5913378684807257,
+    "group": 0,
+    "sha256": "d5f295cd8e0a8077ab74aeb69c516a32d56ec23e51c7ea85817637f3f90c6ad7",
+    "label": "ayo",
+    "source": "gunnshot - Track 50 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 7938,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        9
+      ],
+      [
+        "aprefix",
+        10,
+        27
+      ],
+      [
+        "yotail",
+        28,
+        62
+      ],
+      [
+        "<sil>",
+        63,
+        97
+      ]
+    ]
+  },
+  {
+    "id": 51,
+    "offset": 2569246,
+    "frames": 33923,
+    "duration": 0.7692290249433107,
+    "group": 1,
+    "sha256": "c38b14cc9826f1188b08cb60c84209d789719e83424871315fb08d221294c31c",
+    "label": "ayo",
+    "source": "gunnshot - Track 51 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 12789,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        10
+      ],
+      [
+        "aprefix",
+        11,
+        38
+      ],
+      [
+        "yotail",
+        39,
+        69
+      ],
+      [
+        "<sil>",
+        70,
+        115
+      ]
+    ]
+  },
+  {
+    "id": 52,
+    "offset": 2603169,
+    "frames": 26078,
+    "duration": 0.5913378684807257,
+    "group": 0,
+    "sha256": "ab20165dbf004bb540b2028fc62a0b2ba92daa15db79bd253c97e57718dcbb5c",
+    "label": "ayo",
+    "source": "gunnshot - Track 52 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 2205,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        10
+      ],
+      [
+        "aprefix(2)",
+        11,
+        14
+      ],
+      [
+        "yotail",
+        15,
+        61
+      ],
+      [
+        "<sil>",
+        62,
+        97
+      ]
+    ]
+  },
+  {
+    "id": 53,
+    "offset": 2629247,
+    "frames": 41768,
+    "duration": 0.9471201814058957,
+    "group": 1,
+    "sha256": "3c06203df18585ccb2227b1acf4986e420e5286781a2a6a05532a31eb24b6bf0",
+    "label": "ayo",
+    "source": "gunnshot - Track 53 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 7056,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        13
+      ],
+      [
+        "aprefix",
+        14,
+        25
+      ],
+      [
+        "yotail",
+        26,
+        42
+      ],
+      [
+        "<sil>",
+        43,
+        133
+      ]
+    ]
+  },
+  {
+    "id": 54,
+    "offset": 2671015,
+    "frames": 52369,
+    "duration": 1.1875056689342403,
+    "group": 1,
+    "sha256": "d48bd3175e050b7d5f39166fed8b9dcc27c03003de19ac2a9c9e3504384e6a59",
+    "label": "flygod",
+    "source": "gunnshot - Track 54 flygod.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 55,
+    "offset": 2723384,
+    "frames": 16750,
+    "duration": 0.3798185941043084,
+    "group": 0,
+    "sha256": "2d7458743df05d2b9f1309c6808c40c338cc01e8e0e473822e633684dae22e02",
+    "label": "ayo",
+    "source": "gunnshot - Track 55 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 3087,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        10
+      ],
+      [
+        "aprefix",
+        11,
+        16
+      ],
+      [
+        "yotail",
+        17,
+        32
+      ],
+      [
+        "<sil>",
+        33,
+        76
+      ]
+    ]
+  },
+  {
+    "id": 56,
+    "offset": 2740134,
+    "frames": 33923,
+    "duration": 0.7692290249433107,
+    "group": 1,
+    "sha256": "81452c63d3e5b7b1f49882f1e2a487f6cd99365be047325349a5ff646dd65461",
+    "label": "ayo",
+    "source": "gunnshot - Track 56 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 11025,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        20
+      ],
+      [
+        "aprefix",
+        21,
+        34
+      ],
+      [
+        "yotail(2)",
+        35,
+        63
+      ],
+      [
+        "<sil>",
+        64,
+        115
+      ]
+    ]
+  },
+  {
+    "id": 57,
+    "offset": 2774057,
+    "frames": 27350,
+    "duration": 0.6201814058956916,
+    "group": 0,
+    "sha256": "f5acddacdee63d3cfad0df3271007f8867dd7fa864842c45cb13694ca29abf52",
+    "label": "ayo",
+    "source": "gunnshot - Track 57 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 6174,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        10
+      ],
+      [
+        "aprefix",
+        11,
+        23
+      ],
+      [
+        "yotail",
+        24,
+        49
+      ],
+      [
+        "<sil>",
+        50,
+        100
+      ]
+    ]
+  },
+  {
+    "id": 58,
+    "offset": 2801407,
+    "frames": 33923,
+    "duration": 0.7692290249433107,
+    "group": 1,
+    "sha256": "d8f4a95adc1f09fd0c28f2dce83665138d16dff0374d2f51a6d62e1a135e451b",
+    "label": "ayo",
+    "source": "gunnshot - Track 58 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 19404,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        10
+      ],
+      [
+        "aprefix",
+        11,
+        53
+      ],
+      [
+        "yotail",
+        54,
+        80
+      ],
+      [
+        "<sil>",
+        81,
+        115
+      ]
+    ]
+  },
+  {
+    "id": 59,
+    "offset": 2835330,
+    "frames": 61698,
+    "duration": 1.399047619047619,
+    "group": 2,
+    "sha256": "da576b48c80af0343a95553e11d7af2a0c47b6453c44de5a7503bd07a0f89ce1",
+    "label": "ayo soft",
+    "source": "gunnshot - Track 59 ayo soft.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 5292,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        9
+      ],
+      [
+        "aprefix",
+        10,
+        21
+      ],
+      [
+        "yotail",
+        22,
+        66
+      ],
+      [
+        "<sil>",
+        67,
+        178
+      ]
+    ]
+  },
+  {
+    "id": 60,
+    "offset": 2897028,
+    "frames": 28623,
+    "duration": 0.6490476190476191,
+    "group": 0,
+    "sha256": "a327bbf297a5ddc3333f489d823cb2309b055a2c6a1a85baffd8f34dfd6838d1",
+    "label": "brrrr",
+    "source": "gunnshot - Track 60 brrrr.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 61,
+    "offset": 2925651,
+    "frames": 50249,
+    "duration": 1.1394331065759638,
+    "group": 1,
+    "sha256": "2654f362036a09a124fc698dae7ba99ccfadda5bf157572613b0d87e21f84694",
+    "label": "brrrrrrrrr",
+    "source": "gunnshot - Track 61 brrrrrrrrr.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 62,
+    "offset": 2975900,
+    "frames": 35831,
+    "duration": 0.8124943310657596,
+    "group": 1,
+    "sha256": "985fc72cf42902f1c8bf319279fc524a19627853f6937f55a412b312e44b9ed8",
+    "label": "fuck",
+    "source": "gunnshot - Track 62 fuck.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 63,
+    "offset": 3011731,
+    "frames": 17598,
+    "duration": 0.39904761904761904,
+    "group": 0,
+    "sha256": "f47dde6ce1879a96421852dace1b8a896ad1ffefee0ee6f0078dd947d0360593",
+    "label": "brrr",
+    "source": "gunnshot - Track 63 brrr.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 64,
+    "offset": 3029329,
+    "frames": 34771,
+    "duration": 0.7884580498866213,
+    "group": 1,
+    "sha256": "76956d8e5f711d8015762d9fd1e8ddf2ec4bf9dcff9657e6c57b7799574b8955",
+    "label": "ayo",
+    "source": "gunnshot - Track 64 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 3087,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        9
+      ],
+      [
+        "aprefix(6)",
+        10,
+        16
+      ],
+      [
+        "yotail",
+        17,
+        62
+      ],
+      [
+        "<sil>",
+        63,
+        117
+      ]
+    ]
+  },
+  {
+    "id": 65,
+    "offset": 3064100,
+    "frames": 72935,
+    "duration": 1.6538548752834468,
+    "group": 2,
+    "sha256": "20a6b0d3875a55c8edef7c85e261a7a38f6000000b093a64c8709d54de08013e",
+    "label": "brrrrr",
+    "source": "gunnshot - Track 65 brrrrr.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 66,
+    "offset": 3137035,
+    "frames": 24594,
+    "duration": 0.557687074829932,
+    "group": 0,
+    "sha256": "fbd9834b208bfa2d4d45de8497a5e83469f7a1aa8a522a019594723918f03f1a",
+    "label": "ayo soft",
+    "source": "gunnshot - Track 66 ayo soft.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 7938,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        9
+      ],
+      [
+        "aprefix",
+        10,
+        27
+      ],
+      [
+        "yotail",
+        28,
+        60
+      ],
+      [
+        "<sil>",
+        61,
+        94
+      ]
+    ]
+  },
+  {
+    "id": 67,
+    "offset": 3161629,
+    "frames": 25018,
+    "duration": 0.5673015873015873,
+    "group": 0,
+    "sha256": "646e96b5c8736812be3c43b9cfe9915f17636362fb36d4448fb511214f22da6c",
+    "label": "brr",
+    "source": "gunnshot - Track 67 brr.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 68,
+    "offset": 3186647,
+    "frames": 89472,
+    "duration": 2.028843537414966,
+    "group": 3,
+    "sha256": "1bce919b50f2653a97899905e73caf62373cbd1769f3d4db88ad3482e20985c1",
+    "label": "ayo ayo",
+    "source": "gunnshot - Track 68 ayo ayo.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 69,
+    "offset": 3276119,
+    "frames": 124879,
+    "duration": 2.8317233560090704,
+    "group": 4,
+    "sha256": "34c3383609f23ab5df4f221eb1c50706a3d6ceecc53b736b3adae483de9d3ea1",
+    "label": "ayo ayo ayo ayo",
+    "source": "gunnshot - Track 69 ayo ayo ayo ayo.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 70,
+    "offset": 3400998,
+    "frames": 54701,
+    "duration": 1.2403854875283447,
+    "group": 1,
+    "sha256": "933f4cd467c99624d72bd998b3793f67a58f8bc0f0b8793bf689b723ddee5026",
+    "label": "flygod ayo",
+    "source": "gunnshot - Track 70 flygod ayo.wav",
+    "ayo_single": false,
+    "yo_offset_frames": 0,
+    "method": "not_structural",
+    "segments": []
+  },
+  {
+    "id": 71,
+    "offset": 3455699,
+    "frames": 46008,
+    "duration": 1.043265306122449,
+    "group": 1,
+    "sha256": "e98a71d4c650b89cfd4fc4175ccfaf5077afc328f83952edbd03caf11885be3c",
+    "label": "ayo",
+    "source": "gunnshot - Track 71 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 17199,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        24
+      ],
+      [
+        "aprefix",
+        25,
+        48
+      ],
+      [
+        "yotail",
+        49,
+        76
+      ],
+      [
+        "<sil>",
+        77,
+        142
+      ]
+    ]
+  },
+  {
+    "id": 72,
+    "offset": 3501707,
+    "frames": 35619,
+    "duration": 0.807687074829932,
+    "group": 1,
+    "sha256": "5a100278a572110b0a60bf5a09c0bc61d3c69050a104d9ff2261be73fd9efeed",
+    "label": "ayo",
+    "source": "gunnshot - Track 72 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 7056,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        14
+      ],
+      [
+        "aprefix",
+        15,
+        25
+      ],
+      [
+        "yotail",
+        26,
+        49
+      ],
+      [
+        "<sil>",
+        50,
+        119
+      ]
+    ]
+  },
+  {
+    "id": 73,
+    "offset": 3537326,
+    "frames": 32439,
+    "duration": 0.735578231292517,
+    "group": 0,
+    "sha256": "d97b8b62d231324c126234191767733567628f74798ed4cf9c88484728e1f4af",
+    "label": "ayo soft",
+    "source": "gunnshot - Track 73 ayo soft.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 5733,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        10
+      ],
+      [
+        "aprefix",
+        11,
+        22
+      ],
+      [
+        "yotail",
+        23,
+        62
+      ],
+      [
+        "<sil>",
+        63,
+        112
+      ]
+    ]
+  },
+  {
+    "id": 74,
+    "offset": 3569765,
+    "frames": 38163,
+    "duration": 0.8653741496598639,
+    "group": 1,
+    "sha256": "71565570435b4bdc0ff96d0feff728d53cc2681bab94274697e06ef20159f136",
+    "label": "ayo",
+    "source": "gunnshot - Track 74 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 4851,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        10
+      ],
+      [
+        "aprefix",
+        11,
+        20
+      ],
+      [
+        "yotail",
+        21,
+        76
+      ],
+      [
+        "<sil>",
+        77,
+        124
+      ]
+    ]
+  },
+  {
+    "id": 75,
+    "offset": 3607928,
+    "frames": 36679,
+    "duration": 0.8317233560090703,
+    "group": 1,
+    "sha256": "beeaf3445697f255ba8b008712fa363ffefe218188e07175ed8817b8db550f69",
+    "label": "ayo",
+    "source": "gunnshot - Track 75 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 7938,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        11
+      ],
+      [
+        "aprefix",
+        12,
+        27
+      ],
+      [
+        "yotail",
+        28,
+        70
+      ],
+      [
+        "<sil>",
+        71,
+        121
+      ]
+    ]
+  },
+  {
+    "id": 76,
+    "offset": 3644607,
+    "frames": 30319,
+    "duration": 0.6875056689342404,
+    "group": 0,
+    "sha256": "f636f6bdfd9badcf0a060306d625eaab8918bc276021e12dd1e84f8ba38e8fb9",
+    "label": "ayo",
+    "source": "gunnshot - Track 76 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 4851,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        10
+      ],
+      [
+        "aprefix",
+        11,
+        20
+      ],
+      [
+        "yotail",
+        21,
+        62
+      ],
+      [
+        "<sil>",
+        63,
+        107
+      ]
+    ]
+  },
+  {
+    "id": 77,
+    "offset": 3674926,
+    "frames": 37103,
+    "duration": 0.8413378684807257,
+    "group": 1,
+    "sha256": "4baacf2be4333679fb695faaf2151c486509a3a2141b652f2cc7fc6c9817d9cb",
+    "label": "ayo",
+    "source": "gunnshot - Track 77 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 6174,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        13
+      ],
+      [
+        "aprefix",
+        14,
+        23
+      ],
+      [
+        "yotail",
+        24,
+        61
+      ],
+      [
+        "<sil>",
+        62,
+        122
+      ]
+    ]
+  },
+  {
+    "id": 78,
+    "offset": 3712029,
+    "frames": 45160,
+    "duration": 1.0240362811791384,
+    "group": 1,
+    "sha256": "bb511237b41d19110fb3f854cefd16d08fbc9f3ef8d66d5f8f03a159f3c361cb",
+    "label": "ayo",
+    "source": "gunnshot - Track 78 ayo .wav",
+    "ayo_single": true,
+    "yo_offset_frames": 14112,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        21
+      ],
+      [
+        "aprefix",
+        22,
+        41
+      ],
+      [
+        "yotail",
+        42,
+        51
+      ],
+      [
+        "<sil>",
+        52,
+        140
+      ]
+    ]
+  },
+  {
+    "id": 79,
+    "offset": 3757189,
+    "frames": 41980,
+    "duration": 0.9519274376417234,
+    "group": 1,
+    "sha256": "4e6fd7781a3443e10a1cbf5b491fd67fcd90b85ef443f6984ab19aad2b9b81b3",
+    "label": "ayo",
+    "source": "gunnshot - Track 79 ayo.wav",
+    "ayo_single": true,
+    "yo_offset_frames": 16317,
+    "method": "forced_two_token_alignment_10ms_unverified",
+    "segments": [
+      [
+        "<sil>",
+        0,
+        14
+      ],
+      [
+        "aprefix",
+        15,
+        46
+      ],
+      [
+        "yotail",
+        47,
+        98
+      ],
+      [
+        "<sil>",
+        99,
+        133
+      ]
+    ]
+  }
+]

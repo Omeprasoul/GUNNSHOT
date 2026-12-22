@@ -1,0 +1,26 @@
+id,label,duration_s,yo_offset_frames,yo_offset_ms,method
+28,ayo,1.235578,5733,130.0,forced_two_token_alignment_10ms_unverified
+35,ayo,0.826916,5733,130.0,forced_two_token_alignment_10ms_unverified
+39,ayo,0.961542,10143,230.0,forced_two_token_alignment_10ms_unverified
+48,ayo,0.687506,10143,230.0,forced_two_token_alignment_10ms_unverified
+49,ayo,0.716349,5733,130.0,forced_two_token_alignment_10ms_unverified
+50,ayo,0.591338,7938,180.0,forced_two_token_alignment_10ms_unverified
+51,ayo,0.769229,12789,290.0,forced_two_token_alignment_10ms_unverified
+52,ayo,0.591338,2205,50.0,forced_two_token_alignment_10ms_unverified
+53,ayo,0.94712,7056,160.0,forced_two_token_alignment_10ms_unverified
+55,ayo,0.379819,3087,70.0,forced_two_token_alignment_10ms_unverified
+56,ayo,0.769229,11025,250.0,forced_two_token_alignment_10ms_unverified
+57,ayo,0.620181,6174,140.0,forced_two_token_alignment_10ms_unverified
+58,ayo,0.769229,19404,440.0,forced_two_token_alignment_10ms_unverified
+59,ayo soft,1.399048,5292,120.0,forced_two_token_alignment_10ms_unverified
+64,ayo,0.788458,3087,70.0,forced_two_token_alignment_10ms_unverified
+66,ayo soft,0.557687,7938,180.0,forced_two_token_alignment_10ms_unverified
+71,ayo,1.043265,17199,390.0,forced_two_token_alignment_10ms_unverified
+72,ayo,0.807687,7056,160.0,forced_two_token_alignment_10ms_unverified
+73,ayo soft,0.735578,5733,130.0,forced_two_token_alignment_10ms_unverified
+74,ayo,0.865374,4851,110.0,forced_two_token_alignment_10ms_unverified
+75,ayo,0.831723,7938,180.0,forced_two_token_alignment_10ms_unverified
+76,ayo,0.687506,4851,110.0,forced_two_token_alignment_10ms_unverified
+77,ayo,0.841338,6174,140.0,forced_two_token_alignment_10ms_unverified
+78,ayo,1.024036,14112,320.0,forced_two_token_alignment_10ms_unverified
+79,ayo,0.951927,16317,370.0,forced_two_token_alignment_10ms_unverified

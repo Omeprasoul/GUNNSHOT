@@ -1,0 +1,80 @@
+sample_id,original_label,display_word,CYAN,MAGENTA,YELLOW
+1,BRRRRR,BRRRR,1,2,3
+2,BOOM BOOM HARD,BOOM,4,5,6
+3,boom boom boom boom boom AYO,BOOM,4,5,6
+4,tututututu,TUTUTU,7,8,9
+5,tutututututu,TUTUTU,7,8,9
+6,SKRRRR,SKRRR,10,11,12
+7,brrrr,BRRRR,1,2,3
+8,ah,AH,13,14,15
+9,uh huh,UH-HUH,16,17,18
+10,grrr,GRRR,19,20,21
+11,uh huh,UH-HUH,16,17,18
+12,uh huh,UH-HUH,16,17,18
+13,AH,AH,13,14,15
+14,VROOM VRROOM,VROOM,22,23,24
+15,ah,AH,13,14,15
+16,skrrrrrrrrr,SKRRR,10,11,12
+17,ah,AH,13,14,15
+18,snifff,SNIFF,25,26,27
+19,UH-HUH,UH-HUH,16,17,18
+20,tutututututut,TUTUTU,7,8,9
+21,tutututututut,TUTUTU,7,8,9
+22,tutututututut,TUTUTU,7,8,9
+23,boom boom boom boom,BOOM,4,5,6
+24,boom boom boom boom,BOOM,4,5,6
+25,boom boom boom ayo,BOOM,4,5,6
+26,boom boom boom boom boom ayo,BOOM,4,5,6
+27,brrrrrrrrrr,BRRRR,1,2,3
+28,ayo,AYO,28,29,30
+29,brrrrrrrrrrr AYO,BRRRR,1,2,3
+30,skrrrrrrrrrr,SKRRR,10,11,12
+31,ah,AH,13,14,15
+32,ayo ayo ayo ayo,AYO,28,29,30
+33,ayo ayo,AYO,28,29,30
+34,brrrr,BRRRR,1,2,3
+35,ayo,AYO,28,29,30
+36,brrrrr,BRRRR,1,2,3
+37,brrrrrrrrrr,BRRRR,1,2,3
+38,ah,AH,13,14,15
+39,ayo,AYO,28,29,30
+40,AH,AH,13,14,15
+41,boom boom boom,BOOM,4,5,6
+42,boom boom boom boom,BOOM,4,5,6
+43,boom boom bom,BOOM,4,5,6
+44,boom boom boom,BOOM,4,5,6
+45,boomboomboom,BOOM,4,5,6
+46,boom boom boom boom ayo,BOOM,4,5,6
+47,ayo + boom,AYO,28,29,30
+48,ayo,AYO,28,29,30
+49,ayo,AYO,28,29,30
+50,ayo,AYO,28,29,30
+51,ayo,AYO,28,29,30
+52,ayo,AYO,28,29,30
+53,ayo,AYO,28,29,30
+54,flygod,FLYGOD,31,32,33
+55,ayo,AYO,28,29,30
+56,ayo,AYO,28,29,30
+57,ayo,AYO,28,29,30
+58,ayo,AYO,28,29,30
+59,ayo soft,AYO,28,29,30
+60,brrrr,BRRRR,1,2,3
+61,brrrrrrrrr,BRRRR,1,2,3
+62,fuck,FUCK,34,35,36
+63,brrr,BRRRR,1,2,3
+64,ayo,AYO,28,29,30
+65,brrrrr,BRRRR,1,2,3
+66,ayo soft,AYO,28,29,30
+67,brr,BRRRR,1,2,3
+68,ayo ayo,AYO,28,29,30
+69,ayo ayo ayo ayo,AYO,28,29,30
+70,flygod ayo,FLYGOD,31,32,33
+71,ayo,AYO,28,29,30
+72,ayo,AYO,28,29,30
+73,ayo soft,AYO,28,29,30
+74,ayo,AYO,28,29,30
+75,ayo,AYO,28,29,30
+76,ayo,AYO,28,29,30
+77,ayo,AYO,28,29,30
+78,ayo,AYO,28,29,30
+79,ayo,AYO,28,29,30

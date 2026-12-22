@@ -1,0 +1,35 @@
+PASS: bit-exact stereo dry, clamp/readonly, no-clock safety, 5 manual banks x2, panic
+PASS: sample-exact AUTO output across 256/1024 sample blocks, 18s; peak 0.35730719566345215
+PASS: BAR mode, 3/4 and 7/8 signatures, 75/100/120/160 BPM
+PASS: stop/lost/stale/partial clock, MIDI note 36 at offset 1000
+PASS: tempo + advancing sample counter fallback; stalled counter disables clock
+PASS: four isolated instances, release/reopen, host request flags, display refresh
+PASS: 79 bank SHA256, 24 skin components, filmstrip dimensions, five Q-Link bindings
+PASS: BEAT mode 93 BPM, identical 511/1024-frame rendering
+PASS: 48 kHz resampling, DRIP 1/32 two taps at fallback 120 BPM
+PASS: 2-second transport loop / phase reset
+PASS: two 1/32 taps, 15% relative repeat, wet volume 0/50/100: 90 BPM 44100 Hz 3675 frames
+PASS: two 1/32 taps, 15% relative repeat, wet volume 0/50/100: 120 BPM 44100 Hz 2756 frames
+PASS: two 1/32 taps, 15% relative repeat, wet volume 0/50/100: 93 BPM 48000 Hz 3871 frames
+PASS: two 1/32 taps, 15% relative repeat, wet volume 0/50/100: 20 BPM 192000 Hz 72000 frames
+PASS: two 1/32 taps, 15% relative repeat, wet volume 0/50/100: 400 BPM 8000 Hz 150 frames
+PASS: live wet mute, bit-exact stereo dry, clamp and PANIC clears both taps
+PASS: last valid delay tempo retained with missing host clock
+STRUCTURAL 0 {1: [], 2: [], 3: [], 4: [56], 5: [], 6: [], 7: [], 8: [55]}
+PASS: structural AYO, CHAOS 0 phrase/downbeat marker, block invariance
+STRUCTURAL 1 {1: [28], 2: [58], 3: [79], 4: [55], 5: [64], 6: [35], 7: [50], 8: [57]}
+PASS: structural AYO, CHAOS 1 phrase/downbeat marker, block invariance
+PASS: AYO tail crosses 4-bar loop, cycle metadata False
+PASS: AYO tail crosses 4-bar loop, cycle metadata True
+PASS: 400% gain, exact 4x before clipping, wet-only mute
+PASS: version.xml compatibility preserved
+PASS: noninteger 93 BPM, estimated YO marker on exact quantized downbeat
+PASS: ALPHA05 vs ALPHA06 OFF bit-identical stereo PCM, 60s total (93/120/79 BPM; BAR/BEAT; varying CHAOS)
+PASS: 1000 manual events matched against actual PCM; 79/79 distinct samples, all 12 words and 3 colors; read-only, 220ms expiry, PANIC and reopen
+PASS: AUTO visual events and MIDI visual events
+PASS: AYO MODE manual banks/random 600 events, all 29 eligible samples by PCM; MIDI 60 events; PANIC retains mode, OFF restores non-AYO, reopen defaults OFF
+PASS: AYO MODE AUTO chaos=0 mode=1: 17 PCM-identified AYO events only; block-size invariant
+PASS: AYO MODE AUTO chaos=1 mode=1: 19 PCM-identified AYO events only; block-size invariant
+PASS: AYO MODE AUTO chaos=0.5 mode=0: 31 PCM-identified AYO events only; block-size invariant
+PASS: AYO MODE toggle parameter 19, two frames; parameter indices 0-18 untouched
+PASS: all original TUI components, PNG assets, Q-Link JSON and PCM bank identical to ALPHA05; preview only differs inside toggle

@@ -1,0 +1,845 @@
+{
+  "bounds": [
+    35,
+    125,
+    500,
+    70
+  ],
+  "frame_count": 37,
+  "colors": {
+    "CYAN": "#00B9D3",
+    "MAGENTA": "#E6008A",
+    "YELLOW": "#F6CC00"
+  },
+  "frame_names": [
+    "IDLE",
+    "001_BRRRR_CYAN",
+    "002_BRRRR_MAGENTA",
+    "003_BRRRR_YELLOW",
+    "004_BOOM_CYAN",
+    "005_BOOM_MAGENTA",
+    "006_BOOM_YELLOW",
+    "007_TUTUTU_CYAN",
+    "008_TUTUTU_MAGENTA",
+    "009_TUTUTU_YELLOW",
+    "010_SKRRR_CYAN",
+    "011_SKRRR_MAGENTA",
+    "012_SKRRR_YELLOW",
+    "013_AH_CYAN",
+    "014_AH_MAGENTA",
+    "015_AH_YELLOW",
+    "016_UH-HUH_CYAN",
+    "017_UH-HUH_MAGENTA",
+    "018_UH-HUH_YELLOW",
+    "019_GRRR_CYAN",
+    "020_GRRR_MAGENTA",
+    "021_GRRR_YELLOW",
+    "022_VROOM_CYAN",
+    "023_VROOM_MAGENTA",
+    "024_VROOM_YELLOW",
+    "025_SNIFF_CYAN",
+    "026_SNIFF_MAGENTA",
+    "027_SNIFF_YELLOW",
+    "028_AYO_CYAN",
+    "029_AYO_MAGENTA",
+    "030_AYO_YELLOW",
+    "031_FLYGOD_CYAN",
+    "032_FLYGOD_MAGENTA",
+    "033_FLYGOD_YELLOW",
+    "034_FUCK_CYAN",
+    "035_FUCK_MAGENTA",
+    "036_FUCK_YELLOW"
+  ],
+  "samples": [
+    {
+      "id": 1,
+      "label": "BRRRRR",
+      "sprite": "BRRRR",
+      "frames": {
+        "CYAN": 1,
+        "MAGENTA": 2,
+        "YELLOW": 3
+      }
+    },
+    {
+      "id": 2,
+      "label": "BOOM BOOM HARD",
+      "sprite": "BOOM",
+      "frames": {
+        "CYAN": 4,
+        "MAGENTA": 5,
+        "YELLOW": 6
+      }
+    },
+    {
+      "id": 3,
+      "label": "boom boom boom boom boom AYO",
+      "sprite": "BOOM",
+      "frames": {
+        "CYAN": 4,
+        "MAGENTA": 5,
+        "YELLOW": 6
+      }
+    },
+    {
+      "id": 4,
+      "label": "tututututu",
+      "sprite": "TUTUTU",
+      "frames": {
+        "CYAN": 7,
+        "MAGENTA": 8,
+        "YELLOW": 9
+      }
+    },
+    {
+      "id": 5,
+      "label": "tutututututu",
+      "sprite": "TUTUTU",
+      "frames": {
+        "CYAN": 7,
+        "MAGENTA": 8,
+        "YELLOW": 9
+      }
+    },
+    {
+      "id": 6,
+      "label": "SKRRRR",
+      "sprite": "SKRRR",
+      "frames": {
+        "CYAN": 10,
+        "MAGENTA": 11,
+        "YELLOW": 12
+      }
+    },
+    {
+      "id": 7,
+      "label": "brrrr",
+      "sprite": "BRRRR",
+      "frames": {
+        "CYAN": 1,
+        "MAGENTA": 2,
+        "YELLOW": 3
+      }
+    },
+    {
+      "id": 8,
+      "label": "ah",
+      "sprite": "AH",
+      "frames": {
+        "CYAN": 13,
+        "MAGENTA": 14,
+        "YELLOW": 15
+      }
+    },
+    {
+      "id": 9,
+      "label": "uh huh",
+      "sprite": "UH-HUH",
+      "frames": {
+        "CYAN": 16,
+        "MAGENTA": 17,
+        "YELLOW": 18
+      }
+    },
+    {
+      "id": 10,
+      "label": "grrr",
+      "sprite": "GRRR",
+      "frames": {
+        "CYAN": 19,
+        "MAGENTA": 20,
+        "YELLOW": 21
+      }
+    },
+    {
+      "id": 11,
+      "label": "uh huh",
+      "sprite": "UH-HUH",
+      "frames": {
+        "CYAN": 16,
+        "MAGENTA": 17,
+        "YELLOW": 18
+      }
+    },
+    {
+      "id": 12,
+      "label": "uh huh",
+      "sprite": "UH-HUH",
+      "frames": {
+        "CYAN": 16,
+        "MAGENTA": 17,
+        "YELLOW": 18
+      }
+    },
+    {
+      "id": 13,
+      "label": "AH",
+      "sprite": "AH",
+      "frames": {
+        "CYAN": 13,
+        "MAGENTA": 14,
+        "YELLOW": 15
+      }
+    },
+    {
+      "id": 14,
+      "label": "VROOM VRROOM",
+      "sprite": "VROOM",
+      "frames": {
+        "CYAN": 22,
+        "MAGENTA": 23,
+        "YELLOW": 24
+      }
+    },
+    {
+      "id": 15,
+      "label": "ah",
+      "sprite": "AH",
+      "frames": {
+        "CYAN": 13,
+        "MAGENTA": 14,
+        "YELLOW": 15
+      }
+    },
+    {
+      "id": 16,
+      "label": "skrrrrrrrrr",
+      "sprite": "SKRRR",
+      "frames": {
+        "CYAN": 10,
+        "MAGENTA": 11,
+        "YELLOW": 12
+      }
+    },
+    {
+      "id": 17,
+      "label": "ah",
+      "sprite": "AH",
+      "frames": {
+        "CYAN": 13,
+        "MAGENTA": 14,
+        "YELLOW": 15
+      }
+    },
+    {
+      "id": 18,
+      "label": "snifff",
+      "sprite": "SNIFF",
+      "frames": {
+        "CYAN": 25,
+        "MAGENTA": 26,
+        "YELLOW": 27
+      }
+    },
+    {
+      "id": 19,
+      "label": "UH-HUH",
+      "sprite": "UH-HUH",
+      "frames": {
+        "CYAN": 16,
+        "MAGENTA": 17,
+        "YELLOW": 18
+      }
+    },
+    {
+      "id": 20,
+      "label": "tutututututut",
+      "sprite": "TUTUTU",
+      "frames": {
+        "CYAN": 7,
+        "MAGENTA": 8,
+        "YELLOW": 9
+      }
+    },
+    {
+      "id": 21,
+      "label": "tutututututut",
+      "sprite": "TUTUTU",
+      "frames": {
+        "CYAN": 7,
+        "MAGENTA": 8,
+        "YELLOW": 9
+      }
+    },
+    {
+      "id": 22,
+      "label": "tutututututut",
+      "sprite": "TUTUTU",
+      "frames": {
+        "CYAN": 7,
+        "MAGENTA": 8,
+        "YELLOW": 9
+      }
+    },
+    {
+      "id": 23,
+      "label": "boom boom boom boom",
+      "sprite": "BOOM",
+      "frames": {
+        "CYAN": 4,
+        "MAGENTA": 5,
+        "YELLOW": 6
+      }
+    },
+    {
+      "id": 24,
+      "label": "boom boom boom boom",
+      "sprite": "BOOM",
+      "frames": {
+        "CYAN": 4,
+        "MAGENTA": 5,
+        "YELLOW": 6
+      }
+    },
+    {
+      "id": 25,
+      "label": "boom boom boom ayo",
+      "sprite": "BOOM",
+      "frames": {
+        "CYAN": 4,
+        "MAGENTA": 5,
+        "YELLOW": 6
+      }
+    },
+    {
+      "id": 26,
+      "label": "boom boom boom boom boom ayo",
+      "sprite": "BOOM",
+      "frames": {
+        "CYAN": 4,
+        "MAGENTA": 5,
+        "YELLOW": 6
+      }
+    },
+    {
+      "id": 27,
+      "label": "brrrrrrrrrr",
+      "sprite": "BRRRR",
+      "frames": {
+        "CYAN": 1,
+        "MAGENTA": 2,
+        "YELLOW": 3
+      }
+    },
+    {
+      "id": 28,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 29,
+      "label": "brrrrrrrrrrr AYO",
+      "sprite": "BRRRR",
+      "frames": {
+        "CYAN": 1,
+        "MAGENTA": 2,
+        "YELLOW": 3
+      }
+    },
+    {
+      "id": 30,
+      "label": "skrrrrrrrrrr",
+      "sprite": "SKRRR",
+      "frames": {
+        "CYAN": 10,
+        "MAGENTA": 11,
+        "YELLOW": 12
+      }
+    },
+    {
+      "id": 31,
+      "label": "ah",
+      "sprite": "AH",
+      "frames": {
+        "CYAN": 13,
+        "MAGENTA": 14,
+        "YELLOW": 15
+      }
+    },
+    {
+      "id": 32,
+      "label": "ayo ayo ayo ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 33,
+      "label": "ayo ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 34,
+      "label": "brrrr",
+      "sprite": "BRRRR",
+      "frames": {
+        "CYAN": 1,
+        "MAGENTA": 2,
+        "YELLOW": 3
+      }
+    },
+    {
+      "id": 35,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 36,
+      "label": "brrrrr",
+      "sprite": "BRRRR",
+      "frames": {
+        "CYAN": 1,
+        "MAGENTA": 2,
+        "YELLOW": 3
+      }
+    },
+    {
+      "id": 37,
+      "label": "brrrrrrrrrr",
+      "sprite": "BRRRR",
+      "frames": {
+        "CYAN": 1,
+        "MAGENTA": 2,
+        "YELLOW": 3
+      }
+    },
+    {
+      "id": 38,
+      "label": "ah",
+      "sprite": "AH",
+      "frames": {
+        "CYAN": 13,
+        "MAGENTA": 14,
+        "YELLOW": 15
+      }
+    },
+    {
+      "id": 39,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 40,
+      "label": "AH",
+      "sprite": "AH",
+      "frames": {
+        "CYAN": 13,
+        "MAGENTA": 14,
+        "YELLOW": 15
+      }
+    },
+    {
+      "id": 41,
+      "label": "boom boom boom",
+      "sprite": "BOOM",
+      "frames": {
+        "CYAN": 4,
+        "MAGENTA": 5,
+        "YELLOW": 6
+      }
+    },
+    {
+      "id": 42,
+      "label": "boom boom boom boom",
+      "sprite": "BOOM",
+      "frames": {
+        "CYAN": 4,
+        "MAGENTA": 5,
+        "YELLOW": 6
+      }
+    },
+    {
+      "id": 43,
+      "label": "boom boom bom",
+      "sprite": "BOOM",
+      "frames": {
+        "CYAN": 4,
+        "MAGENTA": 5,
+        "YELLOW": 6
+      }
+    },
+    {
+      "id": 44,
+      "label": "boom boom boom",
+      "sprite": "BOOM",
+      "frames": {
+        "CYAN": 4,
+        "MAGENTA": 5,
+        "YELLOW": 6
+      }
+    },
+    {
+      "id": 45,
+      "label": "boomboomboom",
+      "sprite": "BOOM",
+      "frames": {
+        "CYAN": 4,
+        "MAGENTA": 5,
+        "YELLOW": 6
+      }
+    },
+    {
+      "id": 46,
+      "label": "boom boom boom boom ayo",
+      "sprite": "BOOM",
+      "frames": {
+        "CYAN": 4,
+        "MAGENTA": 5,
+        "YELLOW": 6
+      }
+    },
+    {
+      "id": 47,
+      "label": "ayo + boom",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 48,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 49,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 50,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 51,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 52,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 53,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 54,
+      "label": "flygod",
+      "sprite": "FLYGOD",
+      "frames": {
+        "CYAN": 31,
+        "MAGENTA": 32,
+        "YELLOW": 33
+      }
+    },
+    {
+      "id": 55,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 56,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 57,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 58,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 59,
+      "label": "ayo soft",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 60,
+      "label": "brrrr",
+      "sprite": "BRRRR",
+      "frames": {
+        "CYAN": 1,
+        "MAGENTA": 2,
+        "YELLOW": 3
+      }
+    },
+    {
+      "id": 61,
+      "label": "brrrrrrrrr",
+      "sprite": "BRRRR",
+      "frames": {
+        "CYAN": 1,
+        "MAGENTA": 2,
+        "YELLOW": 3
+      }
+    },
+    {
+      "id": 62,
+      "label": "fuck",
+      "sprite": "FUCK",
+      "frames": {
+        "CYAN": 34,
+        "MAGENTA": 35,
+        "YELLOW": 36
+      }
+    },
+    {
+      "id": 63,
+      "label": "brrr",
+      "sprite": "BRRRR",
+      "frames": {
+        "CYAN": 1,
+        "MAGENTA": 2,
+        "YELLOW": 3
+      }
+    },
+    {
+      "id": 64,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 65,
+      "label": "brrrrr",
+      "sprite": "BRRRR",
+      "frames": {
+        "CYAN": 1,
+        "MAGENTA": 2,
+        "YELLOW": 3
+      }
+    },
+    {
+      "id": 66,
+      "label": "ayo soft",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 67,
+      "label": "brr",
+      "sprite": "BRRRR",
+      "frames": {
+        "CYAN": 1,
+        "MAGENTA": 2,
+        "YELLOW": 3
+      }
+    },
+    {
+      "id": 68,
+      "label": "ayo ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 69,
+      "label": "ayo ayo ayo ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 70,
+      "label": "flygod ayo",
+      "sprite": "FLYGOD",
+      "frames": {
+        "CYAN": 31,
+        "MAGENTA": 32,
+        "YELLOW": 33
+      }
+    },
+    {
+      "id": 71,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 72,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 73,
+      "label": "ayo soft",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 74,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 75,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 76,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 77,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 78,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    },
+    {
+      "id": 79,
+      "label": "ayo",
+      "sprite": "AYO",
+      "frames": {
+        "CYAN": 28,
+        "MAGENTA": 29,
+        "YELLOW": 30
+      }
+    }
+  ]
+}
